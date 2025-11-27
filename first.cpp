@@ -1,24 +1,17 @@
 #include <iostream>
 using namespace std;
 
-void reverseint(int x){
-    string rev;
-    int i=0;
-    while(x){
-        rev[i]=x%10;
-        x/=10;
-        i++;
-    }
-    cout<<rev<<"\n";
-}
 
 
 int main() {
-    int x;
-    cin>>x;
 
-    reverseint(x);
-
+    int b = 20;
+    void *p2 = &b;
+    int arr[5] = {10,20,30,40,50};
+    int *p = arr;
+    int *q = &p;
+    cout<< p<<endl;
+    cout<<*++p<<endl;
 
     return 0;
 }
